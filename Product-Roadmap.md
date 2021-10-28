@@ -1,2 +1,1 @@
-![](https://github.com/Proto-App/Proto-Android/blob/master/images/roadmap.png)
-
+<img src="https://github.com/Proto-App/Proto-Android/blob/master/images/roadmap.png" width="1600" height="380">
