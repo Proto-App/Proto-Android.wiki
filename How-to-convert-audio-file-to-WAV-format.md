@@ -17,4 +17,4 @@ To use **Audio input** component you need WAV file format. You can create WAV fi
 4. Export audio as WAV signed 16-bit PCM (File -> Export -> Export as WAV):
 ![step3](https://user-images.githubusercontent.com/63373346/156925529-4b70bd04-cc8a-4750-a448-e10fb086ed46.jpg)
 
-5. Check WAV file size, app supports max 1MB file.
+5. Check WAV file size, PROTO app supports max 1MB file.
